@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "unity-asset-crawler"
+version = "0.1.0"
+description = "Crawler asset usage from Unity scene files and generate reports"
+authors = ["Mika <your.email@example.com>"]
+readme = "README.md"
+packages = [{include = "unity_asset_crawler", from = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.8"
+pandas = "^2.0.0"
+pyyaml = "^6.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.0"
+black = "^24.0.0"
+
+[tool.poetry.scripts]
+unity-asset-crawl = "unity_asset_crawler.main:main"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
